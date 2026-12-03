@@ -1,0 +1,12 @@
+{
+  "appId": "com.prismrift.ar",
+  "appName": "Prism Rift AR",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#020617",
+    "allowMixedContent": false
+  }
+}

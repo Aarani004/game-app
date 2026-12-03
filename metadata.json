@@ -1,0 +1,6 @@
+{
+  "name": "Prism Rift AR",
+  "description": "Fast-paced browser Augmented Reality arcade game with live camera overlay, simulated AR fallback, gyro tilt, and synthesized Web Audio.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

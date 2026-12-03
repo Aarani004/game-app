@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Prism Rift AR</string>
+    <string name="title_activity_main">Prism Rift AR</string>
+    <string name="package_name">com.prismrift.ar</string>
+    <string name="custom_url_scheme">com.prismrift.ar</string>
+</resources>
